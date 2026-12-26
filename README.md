@@ -1,4 +1,5 @@
-# Probe3D's CLIP, revisited
+# Probe3D's CLIP improved
+
 
 [Probe3D](https://github.com/mbanani/probe3d) runs CLIP's transformer blocks with the image and token axes in the wrong order, so attention mixes images instead of patches.
 
